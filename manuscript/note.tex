@@ -1,0 +1,309 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Lin's interval edge-coloring problem for K7-free graphs at every order},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Interval edge-colorings; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Lin's interval edge-coloring problem for\\ $K_7$-free graphs at every order}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{24 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We settle the $K_7$-free case of Lin's direction for further work
+(arXiv:2612.05310v1, \S11, p.~31) for every $n\ge2$.
+We extend the known colorings on $3g$ vertices to orders $3g+1$ for
+$g\ge2$ and $3g+2$ for $g\ge1$, and use $K_2$ and $K_4$ for orders $2$ and $4$.
+The maximum span is $\lfloor(5n-9)/3\rfloor$, except at orders $2$ and $4$,
+where it is $1$ and $4$, respectively. Lin's rounded bound is attained by
+connected graphs with at most three edges of each color. We also determine
+every attainable span for connected $K_7$-free graphs under any prescribed
+bound on the number of edges of each color. For spans attainable
+on trees of a given order we determine the minimum number of leaves.
+\end{abstract}
+
+\section{The extremal problem}
+Yu-Chia Lin lists ``determining the remaining non-divisible cases of $M_r(n)$''
+among the ``natural directions for further work''
+\cite[\S11, Concluding perspective, p.~31]{lin}.
+Here $M_r(n)$ is the maximum span of an interval edge-coloring on $n$
+vertices with no clique of size $r+1$ \cite[p.~26]{lin}. We show
+that Lin's rounded bound for $M_6(n)$ is sharp for every $n\ge2$.
+
+We follow Asratian and Kamalian \cite[p.~1]{ak} with Lin's conventions
+\cite[\S1, p.~2]{lin}. Graphs are finite and simple with at least one edge.
+An \emph{interval edge-coloring of span $w$} assigns the colors $1,\ldots,w$,
+each at least once, so that the colors at each nonisolated vertex are
+distinct and consecutive. Their set is the vertex's \emph{spectrum}.
+An isolated vertex has empty spectrum and counts toward the order.
+A graph is $K_s$-free if it contains no $s$ pairwise adjacent vertices.
+
+\begin{theorem}\label{thm:main}
+For each integer $n\ge2$, among simple graphs on $n$ vertices with no
+seven pairwise adjacent vertices, the largest positive integer $w$ for
+which some such graph admits a proper edge-coloring using exactly
+$1,\ldots,w$ and having consecutive incident colors at each nonisolated
+vertex is
+\[
+ M_6(n)=
+ \begin{cases}
+ 1 & n=2,\\
+ 4 & n=4,\\
+ \lfloor(5n-9)/3\rfloor & \text{otherwise}.
+ \end{cases}
+\]
+\end{theorem}
+
+Lin's Theorem~10.2, equation~(28) \cite[p.~26]{lin}, gives equality for
+even $n$ with $6\mid 2n$, hence for multiples of six. We use the known
+construction of span $5g-3$ on $3g$ vertices from the multiple-of-three
+theorem cited in \S5, with
+separate examples $K_2$ and $K_4$ for orders $2$ and $4$.
+Going from $3g$ to $3g+2$ requires three more colors. Two successive
+leaves gain only two. Completing an edge to a four-clique gains three.
+
+\section{Evaluating Lin's bound}
+Write $\{x\}$ for the fractional part, $P(x)=\{x\}(1-\{x\})$, and
+$T(x)=\sum_{j\ge0}2^{-j}\operatorname{dist}(2^jx,\mathbb Z)$ for the
+Takagi function. By Lin's equation~(25) and Theorem~10.2, equation~(27)
+\cite[pp.~25--26]{lin},
+\[
+ h(x)=\tfrac12T(x)-P(x)=\tfrac14\sum_{j\ge0}2^{-j}P(2^{j+1}x),
+ \qquad M_6(n)\le\left\lfloor\tfrac{5n}3-6T(1/6)+\tfrac{12}n h(n/6)\right\rfloor .
+\]
+For $x=n/6$ the arguments of $P$ in the sum are $2^j n/3$.
+Their fractional parts are all zero if $3\mid n$, and otherwise belong
+to $\{1/3,2/3\}$. Thus $h(n/6)$ is respectively $0$ or
+$\tfrac14\cdot2\cdot\tfrac29=\tfrac19$. Taking $n=1$ in this evaluation
+gives $6T(1/6)=12(1/9+5/36)=3$.
+For $n\ge5$ the correction is at most $4/(3n)<1/3$, too small to change
+the floor of $(5n-9)/3$. At $n=2,3,4$ the numbers inside the floor are
+$1,2,4$, respectively.
+
+\section{Attaining the bound}
+\paragraph{Multiples of three.}
+We recall the matchings of the multiple-of-three theorem (\S5), tracking
+connectivity and class size. Each parenthesis is one color
+class, in order, and $ab$ denotes the edge joining $a$ and $b$.
+For $g=1$ give a two-edge path colors $1,2$. For $g\ge2$ begin on vertices $z,a,b,c$
+with
+\[
+ (za)\quad(zc,ab)\quad(zb,ac).
+\]
+Reserve a new vertex $d$. Among $a,b,c,d$ precisely $ab,ac$ have
+been used. The last color meets $a,b,c$. Before each step $d$ must either be
+unused or occur in the last color as well. Retire $z$.
+
+Repeat the following step $g-2$ times. Introduce $e,f,h$ and append
+\[
+ (ad,bc)\quad(af,be,cd)\quad(ae,bd,cf)\quad(bh,ce,df)\quad(bf,ch,de).
+\]
+All five classes are matchings. The only edges within the old four
+are $ad,bc,cd,bd$, all available, and no pair repeats. Within this step
+$a$ occurs in positions $1$--$3$, $b,c,d$ in $1$--$5$, $e,f$ in $2$--$5$
+and $h$ in $4$--$5$. Hence spectra remain intervals. Retire $a,b,c$
+and rename $(d,e,f,h)$ as $(a,b,c,d)$. Exactly $de,df$ in the old names
+have been used among the retained vertices, and all four occur in the
+last class. This restores the stated conditions.
+
+Finally introduce a new $e$ and append
+\[
+ (ad,bc)\quad(be,cd)\quad(bd,ce)\quad(de).
+\]
+Again each class is a matching of unused pairs. The positions of
+$a,b,c,d,e$ are respectively $1$, $1$--$3$, $1$--$3$, $1$--$4$, $2$--$4$.
+This gives $5+3(g-2)+1=3g$ vertices and $3+5(g-2)+4=5g-3$ colors.
+The initial four vertices form a connected graph. The first $ad$ joins
+the reserved vertex to it, and each new vertex has an edge to an earlier one.
+
+\paragraph{The two extensions.}
+At an endpoint of an edge of the largest color $w$, attach a leaf
+with color $w+1$. Axenovich uses a pendant edge in
+\cite[p.~11]{ax}. See also \cite[\S4, pp.~9--10]{axjoint} and \cite[Corollary~10.6, p.~29]{lin}.
+The chosen endpoint gains the next color in its spectrum. For $g\ge2$ this gives $5g-2$ colors on $3g+1$ vertices.
+
+For two new vertices use one step of Axenovich's chain of four-cliques
+\cite[Theorem~10, p.~6 and Fig.~6, p.~11]{ax}, also shown in
+\cite[Fig.~1, p.~9, omitting the dashed edges]{axjoint}.
+Choose an edge $uv$ of color $1$, raise every old color by three
+and introduce $x,y$ with
+\[
+ 1:\ (xy)\qquad 2:\ (xu,yv)\qquad 3:\ (xv,yu).
+\]
+The shifted spectra of $u,v$ begin at $4$ and now extend down to $2$.
+Both new spectra are $[1,3]$. This gives $5g$ colors on $3g+2$ vertices
+for $g\ge1$. Separately, $K_2$ has span $1$, and applying the
+four-clique step to $K_2$ gives $K_4$ with span $4$.
+
+Both operations preserve connectivity and use at most two edges per
+new color. In every construction above, each color therefore meets at
+most six vertices. In a clique of size at least two the spectra
+intersect pairwise. By the Helly property for intervals
+\cite[pp.~22, 28]{lin}, their largest left endpoint belongs to them all.
+Thus the clique has at most six vertices. The constructed spans equal the bounds in \S2,
+proving Theorem~\ref{thm:main}.\hfill$\square$
+
+\section{Connected graphs with bounded color classes}
+The small matchings in the construction let us prescribe a bound on
+the number of edges of each color. The graph may vary with the span.
+
+\begin{corollary}\label{cor:range}
+Let $n\ge2$, $b\ge1$ and $w\ge1$ be integers. Set
+\[
+ U_b(n)=
+ \begin{cases}
+ n-1 & b=1,\\
+ \lfloor(3n-4)/2\rfloor & b=2,\\
+ 1 & b\ge3,\ n=2,\\
+ 4 & b\ge3,\ n=4,\\
+ \lfloor(5n-9)/3\rfloor & b\ge3,\ n\notin\{2,4\}.
+ \end{cases}
+\]
+There is a connected simple graph on $n$ vertices with no seven pairwise
+adjacent vertices and a proper edge-coloring using all colors
+$1,\ldots,w$ and no others, consecutive at each vertex and with at most
+$b$ edges of each color, if and only if
+\[
+ n-1\le bw,\qquad w\le U_b(n),\qquad w=1\ \Longrightarrow\ n=2.
+\]
+\end{corollary}
+
+\begin{proof}
+Connectivity requires at least $n-1$ edges, and a connected matching
+on at least two vertices is a single edge. We first show that $U_b(n)$
+is the attainable upper endpoint. For $b=1$, a triangle would require a
+color meeting three vertices by the common-color argument in \S3.
+Thus Asratian and Kamalian's triangle-free bound
+\cite[Theorem~1, pp.~2--3]{ak} gives $w\le n-1$.
+A path with successive colors $1,\ldots,n-1$ attains equality.
+
+For $b=2$, the common-color argument excludes a five-clique. Lee's
+Theorem~6.1(4b) \cite[pp.~20--22]{lee} gives the upper bound.
+For $n=2L$, start with an edge and repeat the four-clique extension
+$L-1$ times, obtaining $3L-2$ colors. For $n=2L+1$ attach one leaf,
+giving $3L-1$. These are Lee's witnesses \cite[\S6.2, p.~22]{lee}
+up to vertex and color order, with at most two edges per color.
+For $b\ge3$, Theorem~\ref{thm:main} and its connected witnesses suffice.
+
+For $n-1\le w\le U_b(n)$, the integer sequence $U_b(m)-m$ starts at
+$-1$ for $m=2$ and increases by zero or one at each step, directly
+from the formulas (the first four values of $U_3$ are $1,2,4,5$).
+Choose $2\le m\le n$ with $U_b(m)-m=w-n$.
+Starting with the maximizing coloring at $m$, attach $n-m$ successive
+leaves, each time using a new largest color. This achieves span $w$.
+
+For $2\le w<n-1\le bw$, apply Proposition~\ref{prop:leaf} below with $m=n-1$.
+The resulting tree has $n$ vertices, is $K_7$-free and realizes span $w$.
+\end{proof}
+
+\begin{proposition}\label{prop:leaf}
+Let $b\ge1$, $w\ge2$ and $w\le m\le bw$ be integers. Among trees with
+$m$ edges admitting a proper edge-coloring using exactly $1,\ldots,w$,
+consecutive at each vertex and with at most $b$ edges per color,
+the minimum number of leaves is
+\[
+ \begin{cases}
+ 2 & w\text{ even},\\
+ \max\{2,\,m-b(w-1)+1\} & w\text{ odd}.
+ \end{cases}
+\]
+A tree of maximum degree at most three always attains this minimum.
+\end{proposition}
+
+\begin{proof}
+Let $L$ be the number of leaves. Every tree here has $L\ge2$ and
+$\sum_{v:\,d(v)\ge3}(d(v)-2)=L-2$, by summing the degrees $d(v)$.
+Thus at most $2L-2$ vertices have odd degree. Let $E$ count the edges
+of even color. At a vertex the number of odd colors minus the number of
+even colors is zero for even degree and at most one for odd degree.
+Summing counts each edge twice, so $2(m-2E)\le2L-2$. For odd $w$,
+$2E\le b(w-1)$, giving the stated lower bound.
+
+Write $w=2k+r$ with $r\in\{0,1\}$. First take $w\le m\le2kb+r$.
+Color a path by writing the pairs $(1,2),(3,4),\ldots,(2k-1,2k)$
+in order, repeating each pair between one and $b$ times.
+Append $w$ if $r=1$. Each repetition adds two edges, so every length
+from $w$ to $2kb+r$ of the same parity as $w$ occurs.
+For an intervening length, start one edge shorter and allocate
+extra copies from the last pair backwards. Since the shorter path
+lacks at least one pair of edges compared with the longest, $(1,2)$
+occurs fewer than $b$ times, even for $k=1$. Prepend $2$.
+Adjacent colors still differ by one, as required.
+
+It remains to treat odd $w$ and $m>b(w-1)+1$. Take the longest path
+just constructed, ending with $b$ copies of $(w-2,w-1)$ followed by $w$.
+At each of the first $m-b(w-1)-1\le b-1$ junctions between these copies,
+attach a leaf of color $w$. The two incident colors there were $w-1$
+and $w-2$. Each attachment gives a distinct vertex of degree three,
+keeps the spectrum consecutive and adds one leaf. Color $w$ occurs
+$m-b(w-1)\le b$ times, and all other colors still occur $b$ times.
+\end{proof}
+
+\paragraph{Scope.}
+When $b\le3$ the common-color argument makes the clique restriction
+automatic. Thus the same range holds for all connected simple graphs
+under these bounds on class size. Lin's separate question about the
+unrestricted maximum at odd orders \cite[\S11, p.~31]{lin} allows
+larger classes and is outside this result.
+
+\section{Verification}
+In the Lean namespace \texttt{IntervalColoring}, the
+\href{https://github.com/the-omega-institute/trureturing/blob/2d7c6bf35376f20166b105de3cfd02fb14e2f369/D5/S3/Combinatorics/Graph/EdgeColouring/IntervalColoring/Coloring.lean}{\texttt{Coloring}} structure uses labeled vertices
+and permits empty spectra. The additional coloring of span zero leaves
+the positive maxima unchanged. The following statements are at the same revision.
+\begin{itemize}
+\item \href{https://github.com/the-omega-institute/trureturing/blob/2d7c6bf35376f20166b105de3cfd02fb14e2f369/D5/S3/Combinatorics/Graph/EdgeColouring/IntervalColoring/CliqueFreeSixOrderThree.lean}{\texttt{isGreatest\_cliqueFree\_seven\_of\_three\_mul}}
+gives the maximum $5g-3$ at $3g$ vertices for $g\ge1$. The same file
+contains the three lists of matchings in \S3 and the general upper
+bound \texttt{Coloring.span\_le\_seven\_all\_orders}.
+\item \href{https://github.com/the-omega-institute/trureturing/blob/2d7c6bf35376f20166b105de3cfd02fb14e2f369/D5/S3/Combinatorics/Graph/EdgeColouring/IntervalColoring/CliqueFreeSixAllOrders.lean}{\texttt{isGreatest\_cliqueFree\_seven\_all\_orders}}
+proves both attainment and optimality in Theorem~\ref{thm:main}.
+\end{itemize}
+We give written proofs of the series evaluation, connectivity,
+Corollary~\ref{cor:range} and Proposition~\ref{prop:leaf}. The accompanying
+\texttt{check.py} tests the constructions on finite ranges specified
+in the README.
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{ak} A.~S. Asratian and R.~R. Kamalian,
+\emph{Interval colorings of edges of a multigraph},
+Applied Mathematics \textbf{5}, Yerevan State University (1987), 25--34.
+English translation, \href{https://arxiv.org/abs/1401.8079v1}{arXiv:1401.8079v1}.
+\bibitem{ax} M.~A. Axenovich,
+\emph{On interval colorings of planar graphs},
+Congressus Numerantium \textbf{159} (2002), 77--94.
+\href{https://iag.math.kit.edu/downloads/discrete-math/MA-papers/a-interval_coloring-planar.pdf}{Author copy} (page numbers cited above).
+\bibitem{axjoint} M.~Axenovich, A.~Gir\~ao, L.~Hollom, J.~Portier,
+E.~Powierski, M.~Savery, Y.~Tamitegama and L.~Versteegen,
+\emph{A note on interval colourings of graphs},
+European Journal of Combinatorics \textbf{120} (2024), 103956.
+\href{https://doi.org/10.1016/j.ejc.2024.103956}{doi:10.1016/j.ejc.2024.103956}.
+Locators refer to \href{https://arxiv.org/abs/2303.04782v2}{arXiv:2303.04782v2}.
+\bibitem{lee} Y.-J. Lee,
+\emph{Maximum Span of Interval Edge-Colorings: Upper-Quarter Odd Resolution,
+the Infinite Family $3\cdot 2^s-1$, Full-Width Rigidity, $M(19)=31$,
+and $K_5$-Free Graphs}, Zenodo (10 December 2026).
+\href{https://doi.org/10.5281/zenodo.25018135}{doi:10.5281/zenodo.25018135}.
+\bibitem{lin} Yu-Chia Lin,
+\emph{The Takagi Function and the Maximum Span of Interval Edge-Colorings},
+\href{https://arxiv.org/abs/2612.05310v1}{arXiv:2612.05310v1} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:lin-2026-interval-edge-coloring-clique-free-six-all-orders:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "2d7c6bf35376f20166b105de3cfd02fb14e2f369",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d7c6bf35376f20166b105de3cfd02fb14e2f369/D5/S3/Combinatorics/Graph/EdgeColouring/IntervalColoring/CliqueFreeSixAllOrders.lean"
+      },
+      "lineage": "collected:lin-2026-interval-edge-coloring-clique-free-six-all-orders:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lin-2026-interval-edge-coloring-clique-free-six-all-orders",
+      "scope": "in_scope",
+      "statement": "For each integer $n\\ge2$, among simple graphs on $n$ vertices with no\nseven pairwise adjacent vertices, the largest positive integer $w$ for\nwhich some such graph admits a proper edge-coloring using exactly\n$1,\\ldots,w$ and having consecutive incident colors at each nonisolated\nvertex is\n\\[\n M_6(n)=\n \\begin{cases}\n 1 & n=2,\\\\\n 4 & n=4,\\\\\n \\lfloor(5n-9)/3\\rfloor & \\text{otherwise}.\n \\end{cases}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Lin's interval edge-coloring problem for K7-free graphs at every order",
+      "toolchain": null,
+      "version": 1,
+      "work": "lin-2026-interval-edge-coloring-clique-free-six-all-orders"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:lin-2026-interval-edge-coloring-clique-free-six-all-orders:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2d7c6bf35376f20166b105de3cfd02fb14e2f369",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d7c6bf35376f20166b105de3cfd02fb14e2f369/D5/S3/Combinatorics/Graph/EdgeColouring/IntervalColoring/CliqueFreeSixAllOrders.lean"
+      },
+      "lineage": "collected:lin-2026-interval-edge-coloring-clique-free-six-all-orders:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lin-2026-interval-edge-coloring-clique-free-six-all-orders",
+      "scope": "in_scope",
+      "statement": "Let $n\\ge2$, $b\\ge1$ and $w\\ge1$ be integers. Set\n\\[\n U_b(n)=\n \\begin{cases}\n n-1 & b=1,\\\\\n \\lfloor(3n-4)/2\\rfloor & b=2,\\\\\n 1 & b\\ge3,\\ n=2,\\\\\n 4 & b\\ge3,\\ n=4,\\\\\n \\lfloor(5n-9)/3\\rfloor & b\\ge3,\\ n\\notin\\{2,4\\}.\n \\end{cases}\n\\]\nThere is a connected simple graph on $n$ vertices with no seven pairwise\nadjacent vertices and a proper edge-coloring using all colors\n$1,\\ldots,w$ and no others, consecutive at each vertex and with at most\n$b$ edges of each color, if and only if\n\\[\n n-1\\le bw,\\qquad w\\le U_b(n),\\qquad w=1\\ \\Longrightarrow\\ n=2.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Lin's interval edge-coloring problem for K7-free graphs at every order",
+      "toolchain": null,
+      "version": 1,
+      "work": "lin-2026-interval-edge-coloring-clique-free-six-all-orders"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:lin-2026-interval-edge-coloring-clique-free-six-all-orders:1:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "2d7c6bf35376f20166b105de3cfd02fb14e2f369",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d7c6bf35376f20166b105de3cfd02fb14e2f369/D5/S3/Combinatorics/Graph/EdgeColouring/IntervalColoring/CliqueFreeSixAllOrders.lean"
+      },
+      "lineage": "collected:lin-2026-interval-edge-coloring-clique-free-six-all-orders:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "lin-2026-interval-edge-coloring-clique-free-six-all-orders",
+      "scope": "in_scope",
+      "statement": "Let $b\\ge1$, $w\\ge2$ and $w\\le m\\le bw$ be integers. Among trees with\n$m$ edges admitting a proper edge-coloring using exactly $1,\\ldots,w$,\nconsecutive at each vertex and with at most $b$ edges per color,\nthe minimum number of leaves is\n\\[\n \\begin{cases}\n 2 & w\\text{ even},\\\\\n \\max\\{2,\\,m-b(w-1)+1\\} & w\\text{ odd}.\n \\end{cases}\n\\]\nA tree of maximum degree at most three always attains this minimum.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Lin's interval edge-coloring problem for K7-free graphs at every order",
+      "toolchain": null,
+      "version": 1,
+      "work": "lin-2026-interval-edge-coloring-clique-free-six-all-orders"
+    }
+  ]
+}

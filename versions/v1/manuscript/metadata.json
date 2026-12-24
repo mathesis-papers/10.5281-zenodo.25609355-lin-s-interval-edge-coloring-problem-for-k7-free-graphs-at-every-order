@@ -1,0 +1,23 @@
+{
+  "id": "lin-2026-interval-edge-coloring-clique-free-six-all-orders",
+  "revision": 1,
+  "problem_ids": [
+    "lin-2026-interval-edge-coloring-clique-free-six-all-orders"
+  ],
+  "topic": "Maximum span of interval edge-colorings of K7-free simple graphs",
+  "title": "Lin's interval edge-coloring problem for K7-free graphs at every order",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We settle the K₇-free case of Lin’s direction for further work (arXiv:2612.05310v1, §11, p. 31) for every n ≥ 2. We extend the known colorings on 3g vertices to orders 3g+1 for g ≥ 2 and 3g+2 for g ≥ 1, and use K₂ and K₄ for orders 2 and 4. The maximum span is floor((5n − 9)/3), except at orders 2 and 4, where it is 1 and 4, respectively. Lin’s rounded bound is attained by connected graphs with at most three edges of each color. We also determine every attainable span for connected K₇-free graphs under any prescribed bound on the number of edges of each color. For spans attainable on trees of a given order we determine the minimum number of leaves.",
+  "summary": "For orders other than 2 and 4, the known colorings at multiples of three and their leaf and four-clique extensions attain Lin’s rounded bound. K₂ and K₄ give the exceptional values. Together with paths, Lee’s witnesses, successive pendant edges and a tree construction, these examples give the full range of spans for connected K₇-free graphs under each color-class bound. The tree construction minimizes the number of leaves.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/2d7c6bf35376f20166b105de3cfd02fb14e2f369/D5/S3/Combinatorics/Graph/EdgeColouring/IntervalColoring/CliqueFreeSixAllOrders.lean"
+}
