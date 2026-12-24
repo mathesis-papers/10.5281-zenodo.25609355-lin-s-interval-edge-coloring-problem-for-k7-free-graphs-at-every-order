@@ -5,13 +5,15 @@
 We settle the K₇-free case of Lin’s direction for further work (arXiv:2612.05310v1, §11, p. 31) for every n ≥ 2. We extend the known colorings on 3g vertices to orders 3g+1 for g ≥ 2 and 3g+2 for g ≥ 1, and use K₂ and K₄ for orders 2 and 4. The maximum span is floor((5n − 9)/3), except at orders 2 and 4, where it is 1 and 4, respectively. Lin’s rounded bound is attained by connected graphs with at most three edges of each color. We also determine every attainable span for connected K₇-free graphs under any prescribed bound on the number of edges of each color. For spans attainable on trees of a given order we determine the minimum number of leaves.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25609356](https://doi.org/10.5281/zenodo.25609356)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25609355](https://doi.org/10.5281/zenodo.25609355)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [lin-2026-interval-edge-coloring-clique-free-six-all-orders](https://mathesis-omega-research.apps.chrono-ai.fun/papers/lin-2026-interval-edge-coloring-clique-free-six-all-orders?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Lin's interval edge-coloring problem for K7-free graphs at every order. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/lin-2026-interval-edge-coloring-clique-free-six-all-orders?version=1
+Haobo Ma, Wenlin Zhang (2026). Lin's interval edge-coloring problem for K7-free graphs at every order. Mathesis, version 1. https://doi.org/10.5281/zenodo.25609356
 
 ## Statement progress
 
